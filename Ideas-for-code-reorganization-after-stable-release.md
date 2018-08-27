@@ -9,3 +9,5 @@ Make some of the enums/parameters list or callable in basic cases:
 - igraph clusterer should also be able to take a callable maybe?
 
 - make a lot of stuff pararellable
+
+- check where to put random seed fixing support
