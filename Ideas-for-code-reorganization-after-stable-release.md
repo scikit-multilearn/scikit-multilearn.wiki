@@ -11,3 +11,5 @@ Make some of the enums/parameters list or callable in basic cases:
 - make a lot of stuff pararellable
 
 - check where to put random seed fixing support
+
+- cleanup meka and make sure mlbaseclassifier does not use require_dense anywhere
